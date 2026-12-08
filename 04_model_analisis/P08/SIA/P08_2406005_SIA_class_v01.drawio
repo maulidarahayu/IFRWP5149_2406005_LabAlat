@@ -1,0 +1,61 @@
+<mxfile host="65bd71144e">
+    <diagram name="Class Diagram" id="0">
+        <mxGraphModel dx="981" dy="1334" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="740" pageHeight="560" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="7buqSBClBFU0Rt554WXR-44" parent="1" style="shape=folder;align=center;verticalAlign=middle;fontStyle=0;tabWidth=160;tabHeight=40;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;rounded=0;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;; font-weight: 700;&quot;&gt;Sistem Akademik&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="380" width="670.5" x="39.5" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" parent="1" style="html=1;whiteSpace=wrap;verticalAlign=top;spacingTop=2;align=left;spacingLeft=6;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=Times New Roman;" value="Tanggung jawab:&lt;br&gt;Mahasiswa: menyimpan data mahasiswa dan mengelolanya (tambah, ubah, hapus).&lt;br&gt;Nilai Mata Kuliah: menyimpan nilai dan status publikasinya; nilai diinput dosen, lalu dipublikasikan.&lt;br&gt;Alasan multiplisitas: satu nilai milik satu mahasiswa; satu mahasiswa punya banyak nilai.&lt;br&gt;Catatan: KHS bukan class (dokumen keluaran hasil baca). Kalender Akademik tetap keputusan terbuka." vertex="1">
+                    <mxGeometry height="90" width="600" x="70" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-33" edge="1" parent="1" style="edgeStyle=none;html=1;exitX=1.008;exitY=0.102;exitDx=0;exitDy=0;entryX=-0.004;entryY=0.146;entryDx=0;entryDy=0;exitPerimeter=0;endArrow=none;endFill=0;entryPerimeter=0;" target="7buqSBClBFU0Rt554WXR-29">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="291.7600000000001" y="134.202" as="sourcePoint"/>
+                        <mxPoint x="450" y="137" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-24" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fillColor=#d5e8d4;strokeColor=#82b366;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="136" width="220" x="70" y="119" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-25" parent="7buqSBClBFU0Rt554WXR-24" style="text;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;- nim: String&lt;/span&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;- nama: String&lt;/span&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;- programStudi: String&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="51" width="220" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-26" parent="7buqSBClBFU0Rt554WXR-24" style="line;strokeWidth=1;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;labelPerimeter=1;fontFamily=Times New Roman;fontColor=#333333;" value="" vertex="1">
+                    <mxGeometry height="8" width="220" y="77" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-27" parent="7buqSBClBFU0Rt554WXR-24" style="text;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ tambah(): void&lt;/span&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ ubah(): void&lt;/span&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ hapus(): void&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="51" width="220" y="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-29" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fillColor=#d5e8d4;strokeColor=#82b366;" value="Nilai Mata Kulian" vertex="1">
+                    <mxGeometry height="108" width="220" x="450" y="119" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-30" parent="7buqSBClBFU0Rt554WXR-29" style="text;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;- nilai: integer&lt;/span&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;- statusPublikasi: StatusPublikasi&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="34" width="220" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-31" parent="7buqSBClBFU0Rt554WXR-29" style="line;strokeWidth=1;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;labelPerimeter=1;fontFamily=Times New Roman;fontColor=#333333;" value="" vertex="1">
+                    <mxGeometry height="8" width="220" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-32" parent="7buqSBClBFU0Rt554WXR-29" style="text;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ inputNilai(nilai: int): void&lt;/span&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ publikasikan(): void&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="40" width="220" y="68" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;nilai milik mahasiswa&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="30" width="120" x="310" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+                    <mxGeometry height="30" width="60" x="270" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
+                    <mxGeometry height="30" width="60" x="405" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-39" parent="1" style="swimlane;fontStyle=1;align=left;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;«enumeration»&lt;/span&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;StatusPublikasi&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="70" width="220" x="450" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="7buqSBClBFU0Rt554WXR-40" parent="7buqSBClBFU0Rt554WXR-39" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;Belum Terpublikasi&lt;/span&gt;&lt;br style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(121, 121, 121, 0.4) rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;Terpublikasi&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="41" width="220" y="29" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
