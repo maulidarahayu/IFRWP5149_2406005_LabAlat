@@ -15,7 +15,7 @@
 
 Skenario adalah bahan latihan yang ditetapkan jobsheet, bukan hasil pengumpulan kebutuhan laboratorium atau institusi nyata.
 
-## Ringkasan Status Pertemuan 1–6
+## Ringkasan Status Pertemuan 1–8
 
 | Pertemuan | Materi | Hasil utama | Status |
 |---|---|---|---|
@@ -25,7 +25,8 @@ Skenario adalah bahan latihan yang ditetapkan jobsheet, bukan hasil pengumpulan 
 | 4 | Use case diagram kumulatif | 5 aktor, 12 use case, 2 collaboration, 17 hubungan (generalization aktor dan use case); SIA: Layanan Hasil Studi (SIA-UC07–UC13) | Model analisis |
 | 5 | Skenario use case | 12 tabel skenario LAB (telaah terhadap diagram P04) dan 7 tabel skenario SIA | Model analisis |
 | 6 | Activity diagram dari skenario | 7 activity diagram LAB dan activity diagram SIA (Input Nilai sampai Lihat KHS serta kelola data mahasiswa) | Model analisis |
-| 7 | Assessment Pertemuan 1–6 | Lihat bagian Assessment di bawah | Menyusul |
+| 7 | Assessment Pertemuan 1–6 & Sequence diagram | Evaluasi capaian P01–P06 serta pemodelan sequence diagram LAB (peminjaman, pengembalian, keputusan) dan SIA | Model analisis (sebagian draf) |
+| 8 | Class diagram | Class diagram LAB (`P08_2406005_LAB_class_v01`) dan SIA (`P08_2406005_SIA_class_v01`), logbook, metadata, dan jobsheet review | Model analisis |
 
 ## Struktur Folder
 
@@ -37,7 +38,8 @@ IFRWP5149_2406005_LabAlat/
 │   ├── P03_2406005_logbook_v01.md
 │   ├── P04_2406005_logbook_v01.md
 │   ├── P05_2406005_logbook_v01.md
-│   └── P06_2406005_logbook_v01.md
+│   ├── P06_2406005_logbook_v01.md
+│   └── P08_2406005_logbook.md
 ├── 01_skenario/
 │   ├── P02_LAB_scenario_v01.md
 │   ├── P02_SIA_scenario_v01.md
@@ -57,6 +59,8 @@ IFRWP5149_2406005_LabAlat/
 │   ├── P04_metadata_artefak_v01.md
 │   ├── P05_metadata_artefak_vo1.md
 │   ├── P06_metadata_artefak_vo1.md
+│   ├── P07_metadata_artefak_v01.md
+│   ├── P08_metadata_artefak_v01.md
 │   └── template_metadata_artefak_v01.md
 ├── 03_latihan_tools/
 │   ├── P01/
@@ -143,14 +147,32 @@ IFRWP5149_2406005_LabAlat/
 │   │       ├── P06_2406005_SIA_activity_ubah_data_mahasiswa_v01.drawio.png
 │   │       ├── P06_2406087_SIA_activity_v01.drawio
 │   │       └── catatan.drawio
-│   └── file.md
+│   ├── P07/
+│   │   ├── LAB/
+│   │   │   ├── .$P07_2406005_LAB_sequence_pengembalian_v01.drawio.bkp
+│   │   │   ├── P07_2406005_LAB_sequence_keputusan_v01.drawio
+│   │   │   ├── P07_2406005_LAB_sequence_peminjaman_v01.drawio
+│   │   │   ├── P07_2406005_LAB_sequence_peminjaman_v01.png
+│   │   │   └── P07_2406005_LAB_sequence_pengembalian_v01.drawio
+│   │   └── SIA/
+│   │       └── P07_2406005_SIA_sequence_v01.drawio
+│   └── P08/
+│       ├── LAB/
+│       │   ├── P08_2406005_LAB_class_v01.drawio
+│       │   └── P08_2406005_LAB_class_v01.png
+│       └── SIA/
+│           ├── P08_2406005_SIA_class_v01.drawio
+│           └── P08_2406005_SIA_class_v01.png
 ├── 05_model_desain/
 │   └── v01.md
 ├── 06_laporan/
 │   ├── P01_2406005_laporan_singkat_v01.md
 │   ├── P02_2406005_jobsheet_review_v01.md
 │   ├── P03_2406005_jobsheet_review_v01.md
-│   └── P04_2406005_jobsheet_review_v01
+│   ├── P04_2406005_jobsheet_review_v01.md
+│   ├── P05_2406005_jobsheet_review_v01.md
+│   ├── P06_2406005_jobsheet_review_v01.md
+│   └── P08_2406005_jobsheet_review_v01.md
 └── README.md
 ```
 
@@ -189,16 +211,27 @@ Pola: `P<dua digit>_<NIM>_<KASUS>_<ARTEFAK>_v<NN>.<ekstensi>`
 - LAB: `P04_2406005_LAB_usecase_v01.drawio` / `.png`
 - SIA: `P04_2406005_SIA_usecase_v01.drawio` / `.png`, `P04_2406005_SIA_deskripsi_v01.md`
 - Kebutuhan dan skenario: `P04_LAB_kebutuhan_v01.md`, `P04_LAB_skenario_v01.md`, `P04_SIA_kebutuhan_v01.md`, `P04_SIA_skenario_v01.md`
-- Review: `P04_2406005_jobsheet_review_v01`
+- Review: `P04_2406005_jobsheet_review_v01.md`
 
 ### Pertemuan 5
-- `01_skenario/P05_2406005_LAB_skenario_v01.md` dan `P05_2406005_SIA_skenario_v01.md`
-- `04_model_analisis/P05/LAB/P05_2406005_LAB_skenario_v01.drawio`
-- `04_model_analisis/P05/SIA/P05_2406005_SIA_skenario_v01.drawio`
+- Skenario: `01_skenario/P05_2406005_LAB_skenario_v01.md` dan `P05_2406005_SIA_skenario_v01.md`
+- Diagram skenario: `04_model_analisis/P05/LAB/P05_2406005_LAB_skenario_v01.drawio`, `04_model_analisis/P05/SIA/P05_2406005_SIA_skenario_v01.drawio`
+- Administrasi & Review: `P05_2406005_logbook_v01.md`, `P05_metadata_artefak_vo1.md`, `P05_2406005_jobsheet_review_v01.md`
 
 ### Pertemuan 6 (`04_model_analisis/P06/`)
 - LAB (7 activity, masing-masing `.drawio` + `.png`): `cetak_bukti`, `kelola_data`, `keputusan`, `laporan`, `lihat_ketersediaan`, `peminjaman`, `pengembalian`
 - SIA (masing-masing `.drawio` + `.png`): `input_nilai_mata_kuliah`, `lihat_khs`, `lihat_kalender_akademik`, `kelola_data`, `tambah_data_mahasiswa`, `ubah_data_mahasiswa`, `hapus_data_mahasiswa`, serta `P06_2406087_SIA_activity_v01.drawio` dan `catatan.drawio`
+- Administrasi & Review: `P06_2406005_logbook_v01.md`, `P06_metadata_artefak_vo1.md`, `P06_2406005_jobsheet_review_v01.md`
+
+### Pertemuan 7 (`04_model_analisis/P07/`)
+- LAB (sequence diagram): `P07_2406005_LAB_sequence_peminjaman_v01.drawio` / `.png`, `P07_2406005_LAB_sequence_pengembalian_v01.drawio`, `P07_2406005_LAB_sequence_keputusan_v01.drawio`
+- SIA (sequence diagram): `P07_2406005_SIA_sequence_v01.drawio`
+- Metadata: `02_template/P07_metadata_artefak_v01.md`
+
+### Pertemuan 8 (`04_model_analisis/P08/`)
+- LAB (class diagram): `P08_2406005_LAB_class_v01.drawio` / `.png`
+- SIA (class diagram): `P08_2406005_SIA_class_v01.drawio` / `.png`
+- Administrasi & Review: `00_administrasi/P08_2406005_logbook.md`, `02_template/P08_metadata_artefak_v01.md`, `06_laporan/P08_2406005_jobsheet_review_v01.md`
 
 ## Assessment Pertemuan 7 (Pertemuan 1–6)
 
@@ -249,7 +282,7 @@ Centang setelah Anda memeriksa hasilnya, bukan sebelum.
 | Konsep | Ringkasan | Pertemuan |
 |---|---|---|
 | Berkas sumber vs ekspor | `.drawio` adalah sumber; PNG hanya untuk tinjauan | 1, 2 |
-| Penamaan dan versi | Pola `P<NN>_<NIM>_<KASUS>_<ARTEFAK>_v<NN>`; versi sumber dan ekspor sama | 1–6 |
+| Penamaan dan versi | Pola `P<NN>_<NIM>_<KASUS>_<ARTEFAK>_v<NN>`; versi sumber dan ekspor sama | 1–8 |
 | Aktor dan batas sistem | Aktor di luar batas, use case di dalam | 2, 3 |
 | Asosiasi | Menunjukkan partisipasi, bukan alur proses | 2, 3 |
 | Include | Perilaku wajib; panah dari penyerta ke yang disertakan | 3, 4, 5, 6 |
@@ -258,7 +291,8 @@ Centang setelah Anda memeriksa hasilnya, bukan sebelum.
 | Collaboration | Tidak punya langkah atau tabel skenario sendiri; tidak digambar di activity | 4, 5, 6 |
 | Skenario | Tabel Kegiatan/Respon sistem; penomoran berlanjut ke Alternative | 5 |
 | Activity diagram | Diturunkan dari skenario: normal → alur utama, alternative → decision, include → action wajib, extend → cabang bersyarat | 6 |
+| Sequence & Class diagram | Pemodelan interaksi objek berurutan dan struktur kelas/relasi dari domain analisis | 7, 8 |
 
 ## Kesimpulan
 
-Pertemuan 1–6 membangun alur kerja pemodelan secara bertahap: mulai dari penyiapan workspace dan kakas draw.io, notasi dasar UML, use case diagram dan description, diagram kumulatif, tabel skenario, hingga activity diagram yang tertelusur ke langkah skenario. Seluruh artefak disimpan dengan penamaan dan versi yang konsisten agar mudah diperiksa dan dilanjutkan.
+Pertemuan 1–8 membangun alur kerja pemodelan analisis secara bertahap: mulai dari penyiapan workspace dan kakas draw.io, notasi dasar UML, use case diagram dan description, diagram kumulatif, tabel skenario, activity diagram, sequence diagram, hingga class diagram yang tertelusur ke spesifikasi kebutuhan dan skenario. Seluruh artefak disimpan dengan penamaan dan versi yang konsisten agar mudah diperiksa dan dilanjutkan ke tahap desain.
