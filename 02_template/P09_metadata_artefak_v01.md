@@ -1,0 +1,11 @@
+ID artefak : P09
+Judul : Class Diagram
+Pertemuan : 09
+Sumber skenario : Modul PERTEMUAN 9
+Jenis/status : 
+Kakas : draw.io
+Pembuat : 2406005 Siti Maulida Rahayu
+Versi dan tanggal : V01 / 14-12-2026
+Asumsi/pertanyaan : Hak akses sesuai; autentikasi di luar latihan
+Pemeriksaan :
+Riwayat revisi :
